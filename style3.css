@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1f2933;
+}
+
+.page {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    color: #0b3d91;
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+h2 {
+    color: #174ea6;
+    margin-top: 28px;
+}
+
+p, li {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+th, td {
+    border: 1px solid #d0d7de;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #e8f0fe;
+}
